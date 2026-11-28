@@ -1,0 +1,33 @@
+<svg width="460" height="232" viewBox="0 0 460 232" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Activity Stats">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="459" height="231" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="28" cy="30" r="4.5" fill="#1a7f37"/>
+  <text x="42" y="34" fill="#1f2328" font-size="15" font-weight="700">Activity &amp; Proof</text>
+  <text x="436" y="34" fill="#656d76" font-size="11" text-anchor="end">Public + Private</text>
+  <line x1="24" y1="48" x2="436" y2="48" stroke="#d0d7de" stroke-width="1"/>
+  
+    <g transform="translate(24, 76)">
+      <text x="0" y="0" fill="#656d76" font-size="12.5" font-weight="500">Total Contributions (All-Time)</text>
+      <text x="412" y="0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="end">356</text>
+    </g>
+    <g transform="translate(24, 104)">
+      <text x="0" y="0" fill="#656d76" font-size="12.5" font-weight="500">Contributions (Last 12 Months)</text>
+      <text x="412" y="0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="end">92 (86% private)</text>
+    </g>
+    <g transform="translate(24, 132)">
+      <text x="0" y="0" fill="#656d76" font-size="12.5" font-weight="500">Repositories Built</text>
+      <text x="412" y="0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="end">24 (15 public · 9 private)</text>
+    </g>
+    <g transform="translate(24, 160)">
+      <text x="0" y="0" fill="#656d76" font-size="12.5" font-weight="500">Longest / Current Streak</text>
+      <text x="412" y="0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="end">4d / 0d</text>
+    </g>
+    <g transform="translate(24, 188)">
+      <text x="0" y="0" fill="#656d76" font-size="12.5" font-weight="500">Building on GitHub Since</text>
+      <text x="412" y="0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="end">2020</text>
+    </g>
+  <text x="24" y="216" fill="#656d76" font-size="10.5">Auto-updated via GitHub Actions · 2026-11-28</text>
+  <text x="436" y="216" fill="#0969da" font-size="10.5" font-weight="600" text-anchor="end">@Harshit-Vavaiya</text>
+</svg>
