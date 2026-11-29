@@ -2,10 +2,9 @@
 
 **Full-Stack, AI & Systems Engineer** — I build production web platforms, distributed backend engines, high-frequency browser telemetry tools, and guardrailed AI/RAG systems. I care about clean architecture, measurable proof, and shipping end-to-end.
 
-<!-- Update these links with your live URLs -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-harshitvavaiya-0969da?style=flat-square)](https://github.com/Harshit-Vavaiya/portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-Contact-24292f?style=flat-square&logo=maildotru&logoColor=white)](mailto:harshitpatelhv9@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshitvavaiya)
+[![Email](https://img.shields.io/badge/Email-Contact-24292f?style=flat-square&logo=maildotru&logoColor=white)](mailto:harshitsvavaiya@gmail.com)
 
 ---
 
