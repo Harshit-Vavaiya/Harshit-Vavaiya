@@ -13,33 +13,33 @@
   <line x1="24" y1="48" x2="436" y2="48" stroke="#30363d" stroke-width="1"/>
   <rect x="24" y="66" width="412" height="10" rx="5" fill="#21262d"/>
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="24.00" y="66" width="191.63" height="10" fill="#3178c6"/>
-    <rect x="215.63" y="66" width="86.97" height="10" fill="#3572A5"/>
-    <rect x="302.60" y="66" width="48.05" height="10" fill="#fcb32c"/>
-    <rect x="350.65" y="66" width="29.52" height="10" fill="#e34c26"/>
-    <rect x="380.17" y="66" width="28.58" height="10" fill="#f1e05a"/>
-    <rect x="408.75" y="66" width="18.60" height="10" fill="#b07219"/>
+    <rect x="24.00" y="66" width="189.95" height="10" fill="#3178c6"/>
+    <rect x="213.95" y="66" width="89.69" height="10" fill="#3572A5"/>
+    <rect x="303.64" y="66" width="47.63" height="10" fill="#fcb32c"/>
+    <rect x="351.27" y="66" width="29.38" height="10" fill="#e34c26"/>
+    <rect x="380.66" y="66" width="28.33" height="10" fill="#f1e05a"/>
+    <rect x="408.99" y="66" width="18.44" height="10" fill="#b07219"/>
   </g>
   
     <g transform="translate(24, 104)">
       <circle cx="5" cy="-4" r="4.5" fill="#3178c6"/>
       <text x="16" y="0" fill="#c9d1d9" font-size="12.5" font-weight="600">TypeScript</text>
-      <text x="196" y="0" fill="#8b949e" font-size="12" text-anchor="end">46.5%</text>
+      <text x="196" y="0" fill="#8b949e" font-size="12" text-anchor="end">46.1%</text>
     </g>
     <g transform="translate(236, 104)">
       <circle cx="5" cy="-4" r="4.5" fill="#3572A5"/>
       <text x="16" y="0" fill="#c9d1d9" font-size="12.5" font-weight="600">Python</text>
-      <text x="196" y="0" fill="#8b949e" font-size="12" text-anchor="end">21.1%</text>
+      <text x="196" y="0" fill="#8b949e" font-size="12" text-anchor="end">21.8%</text>
     </g>
     <g transform="translate(24, 132)">
       <circle cx="5" cy="-4" r="4.5" fill="#fcb32c"/>
       <text x="16" y="0" fill="#c9d1d9" font-size="12.5" font-weight="600">MDX</text>
-      <text x="196" y="0" fill="#8b949e" font-size="12" text-anchor="end">11.7%</text>
+      <text x="196" y="0" fill="#8b949e" font-size="12" text-anchor="end">11.6%</text>
     </g>
     <g transform="translate(236, 132)">
       <circle cx="5" cy="-4" r="4.5" fill="#e34c26"/>
       <text x="16" y="0" fill="#c9d1d9" font-size="12.5" font-weight="600">HTML</text>
-      <text x="196" y="0" fill="#8b949e" font-size="12" text-anchor="end">7.2%</text>
+      <text x="196" y="0" fill="#8b949e" font-size="12" text-anchor="end">7.1%</text>
     </g>
     <g transform="translate(24, 160)">
       <circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/>
