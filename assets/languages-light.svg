@@ -13,28 +13,28 @@
   <line x1="24" y1="48" x2="436" y2="48" stroke="#d0d7de" stroke-width="1"/>
   <rect x="24" y="66" width="412" height="10" rx="5" fill="#eaeef2"/>
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="24.00" y="66" width="189.95" height="10" fill="#3178c6"/>
-    <rect x="213.95" y="66" width="89.69" height="10" fill="#3572A5"/>
-    <rect x="303.64" y="66" width="47.63" height="10" fill="#fcb32c"/>
-    <rect x="351.27" y="66" width="29.38" height="10" fill="#e34c26"/>
-    <rect x="380.66" y="66" width="28.33" height="10" fill="#f1e05a"/>
-    <rect x="408.99" y="66" width="18.44" height="10" fill="#b07219"/>
+    <rect x="24.00" y="66" width="189.56" height="10" fill="#3178c6"/>
+    <rect x="213.56" y="66" width="90.35" height="10" fill="#3572A5"/>
+    <rect x="303.91" y="66" width="47.54" height="10" fill="#fcb32c"/>
+    <rect x="351.45" y="66" width="29.32" height="10" fill="#e34c26"/>
+    <rect x="380.77" y="66" width="28.27" height="10" fill="#f1e05a"/>
+    <rect x="409.04" y="66" width="18.40" height="10" fill="#b07219"/>
   </g>
   
     <g transform="translate(24, 104)">
       <circle cx="5" cy="-4" r="4.5" fill="#3178c6"/>
       <text x="16" y="0" fill="#24292f" font-size="12.5" font-weight="600">TypeScript</text>
-      <text x="196" y="0" fill="#656d76" font-size="12" text-anchor="end">46.1%</text>
+      <text x="196" y="0" fill="#656d76" font-size="12" text-anchor="end">46.0%</text>
     </g>
     <g transform="translate(236, 104)">
       <circle cx="5" cy="-4" r="4.5" fill="#3572A5"/>
       <text x="16" y="0" fill="#24292f" font-size="12.5" font-weight="600">Python</text>
-      <text x="196" y="0" fill="#656d76" font-size="12" text-anchor="end">21.8%</text>
+      <text x="196" y="0" fill="#656d76" font-size="12" text-anchor="end">21.9%</text>
     </g>
     <g transform="translate(24, 132)">
       <circle cx="5" cy="-4" r="4.5" fill="#fcb32c"/>
       <text x="16" y="0" fill="#24292f" font-size="12.5" font-weight="600">MDX</text>
-      <text x="196" y="0" fill="#656d76" font-size="12" text-anchor="end">11.6%</text>
+      <text x="196" y="0" fill="#656d76" font-size="12" text-anchor="end">11.5%</text>
     </g>
     <g transform="translate(236, 132)">
       <circle cx="5" cy="-4" r="4.5" fill="#e34c26"/>
